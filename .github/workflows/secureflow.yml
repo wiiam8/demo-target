@@ -36,8 +36,7 @@ jobs:
       - name: pip-audit (dependencies)
         run: |
           pip install --quiet pip-audit
-          pip-audit -r requirements.txt --no-deps --disable-pip -f json -o pip-audit.json || true
-
+          pip-audit -r requirements.txt -f json -o pip-audit.json || true
       # Uncomment to enable the two extra scanners once the MVP chain works:
       # - name: Semgrep (code)
       #   run: |
